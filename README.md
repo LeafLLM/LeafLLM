@@ -2,6 +2,6 @@ honestly nothing too fancy to set up this one locally, i dont plan on using some
 
 # LEAFLLM
 
-whos that? thats me!!!! 
+im an artist and engineer, currently a member of team 3598 
 
-this is a work in progress website to show off my art and engineering projects. would be kinda fun to explain it all :3
+i've done work for Shredder Hack Club !!
