@@ -13,18 +13,27 @@ header {
     background-image: url("assets/Banner-PH.png");
     background-position: center center;
     background-size: cover;
+    max-height: 150px;
+    overflow: hidden;
+}
+.header-wrap {
+    max-width: 100%;
+   /* margin: 0 auto; */
+   margin-bottom: 5px;
 }
 .leaf-logo {
-    width: 50%;
+    width: 40%;
     height: auto;
+    max-height: 150px;
+    max-width: auto;
 }
 .divider {
     width: 100%;
     height: auto;
     display: block;
-}
+   }
 .sylvie {
-    width: 20%;
+    width: 35%;
     height:auto;
 }
 
@@ -32,18 +41,38 @@ navbar {
     display: flex;
     flex-direction: column;
     background-color: var(--light-blue);
+    justify-content:space-between;
+    padding: 8px;
+    margin-right: 5px;
+    width: 100px;
+}
+
+.body-wrap {
+    max-width: 80%;
+    border: 3px solid var(--blue-bell);
+    margin: 0 auto;
+    padding: 5px;
 }
 
 
 .main-wrapper {
     display: flex;
+    align-items:flex-start;
+}
+    
+.main-wrapper a {
+    text-decoration: none;
+    color: var(--blue-bell);
+    /*text-align: center;*/
+    padding: 3px;
+    margin: 2px;
+    border: 1px solid var(--powder-blue);
 }
 .about-me {
     border: 2px solid var(--blue-bell);
-}
-.abt-wrapper {
-    display:flex;
+    padding: 3px;
 }
 .status {
-    flex:1;
+     border: 2px solid var(--blue-bell);
 }
+
