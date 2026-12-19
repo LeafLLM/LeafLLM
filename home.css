@@ -10,10 +10,11 @@ body {
 }
 header {
     border: 4px solid var(--light-blue);
-    background-image: url("assets/Banner-PH.png");
+    border-bottom: none;
+    background-image: url("assets/web-banner.png");
     background-position: center center;
     background-size: cover;
-    max-height: 150px;
+    aspect-ratio: 3/1;
     overflow: hidden;
 }
 .header-wrap {
@@ -52,6 +53,7 @@ navbar {
     border: 3px solid var(--blue-bell);
     margin: 0 auto;
     padding: 5px;
+    overflow:hidden;
 }
 
 
