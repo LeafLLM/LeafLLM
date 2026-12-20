@@ -14,7 +14,6 @@ header {
     background-image: url("assets/web-banner.png");
     background-position: center center;
     background-size: cover;
-    aspect-ratio: 3/1;
     overflow: hidden;
 }
 .header-wrap {
@@ -23,28 +22,23 @@ header {
    margin-bottom: 5px;
 }
 .leaf-logo {
-    width: 40%;
-    height: auto;
-    max-height: 150px;
+    width:auto;
+    height: 150px;
+    /*max-height: 350px;*/
     max-width: auto;
+    padding-top: 25px;
 }
 .divider {
     width: 100%;
     height: auto;
     display: block;
    }
-.sylvie {
-    width: 35%;
-    height:auto;
-}
-
 navbar {
     display: flex;
     flex-direction: column;
+    gap: 4px;
     background-color: var(--light-blue);
-    justify-content:space-between;
     padding: 8px;
-    margin-right: 5px;
     width: 100px;
 }
 
@@ -56,10 +50,15 @@ navbar {
     overflow:hidden;
 }
 
-
 .main-wrapper {
     display: flex;
-    align-items:flex-start;
+    align-items:stretch;
+}
+
+main {
+    display:flex;
+    margin:3px;
+    border: 2px solid var(--blue-bell);
 }
     
 .main-wrapper a {
@@ -67,14 +66,24 @@ navbar {
     color: var(--blue-bell);
     /*text-align: center;*/
     padding: 3px;
-    margin: 2px;
     border: 1px solid var(--powder-blue);
 }
+
+.sylvie {
+    width:auto;
+    height:auto;
+    align-self: flex-start;
+    max-height:270px;
+}
+
 .about-me {
-    border: 2px solid var(--blue-bell);
-    padding: 3px;
+    padding: 10px;
+    flex: 1;
+    min-width:0;
 }
 .status {
      border: 2px solid var(--blue-bell);
+     flex: 0 0 20%;
+     padding: 5px; 
 }
 
