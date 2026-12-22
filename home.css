@@ -33,19 +33,21 @@ header {
     height: auto;
     display: block;
    }
-navbar {
+nav {
     display: flex;
     flex-direction: column;
     gap: 4px;
     background-color: var(--light-blue);
     padding: 8px;
-    width: 100px;
+    width: auto;
+    flex: 0 0 100px;
+    zoom: 1.5;
 }
 
 .body-wrap {
     max-width: 80%;
     border: 3px solid var(--blue-bell);
-    margin: 0 auto;
+    margin: auto;
     padding: 5px;
     overflow:hidden;
 }
@@ -53,12 +55,15 @@ navbar {
 .main-wrapper {
     display: flex;
     align-items:stretch;
-}
+    min-height: 300px;
+   /* border: 3px solid red; */
+    }
 
 main {
     display:flex;
-    margin:3px;
     border: 2px solid var(--blue-bell);
+    flex: 4; 
+    gap: 2px;
 }
     
 .main-wrapper a {
@@ -80,10 +85,27 @@ main {
     padding: 10px;
     flex: 1;
     min-width:0;
+    border: 2px solid var(--light-blue);
 }
 .status {
-     border: 2px solid var(--blue-bell);
-     flex: 0 0 20%;
-     padding: 5px; 
+    border: 2px solid var(--light-blue);
+    flex: 0 0 180px;
+    padding:10px;
 }
 
+.cs-divider {
+    display: block;
+    height:auto;
+    width: 100%;
+    margin:3px;
+}
+
+.featured {
+    display: flex;
+    gap: 3px;
+}
+.card {
+    margin: 0 auto;
+    border: 2px solid red;
+    padding: 10px;
+}
