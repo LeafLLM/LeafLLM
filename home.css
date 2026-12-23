@@ -41,7 +41,6 @@ nav {
     padding: 8px;
     width: auto;
     flex: 0 0 100px;
-    zoom: 1.5;
 }
 
 .body-wrap {
@@ -91,6 +90,20 @@ main {
     border: 2px solid var(--light-blue);
     flex: 0 0 180px;
     padding:10px;
+}
+#statuscafe {
+    padding: .5em;
+    border: 1px solid red;
+    text-decoration: none;
+}
+#statuscafe a {
+    color: var(--light-blue);
+}
+#statuscafe-username {
+    margin-bottom: .5em;
+}
+#statuscafe-content {
+    margin: 0 1em 0.5em 1em;
 }
 
 .cs-divider {
