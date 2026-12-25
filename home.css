@@ -4,6 +4,7 @@
     --powder-blue: #AED6F1;
     --sky-blue: #85C1E9;
     --blue-bell: #5DADE2;
+    --royal-blue: #1151DF;
 }
 body {
     background-image: url("assets/blue - light.png");
@@ -23,15 +24,18 @@ header {
 }
 .leaf-logo {
     width:auto;
-    height: 150px;
-    /*max-height: 350px;*/
-    max-width: auto;
+    /*height: 150px;*/
+    max-height: 200px;
+   /* max-width: auto;*/
     padding-top: 25px;
+    padding-left: 3em;
 }
 .divider {
     width: 100%;
-    height: auto;
+    height: 50px;
     display: block;
+    background-image: url("assets/f2u lace/7.png");
+    background-repeat: repeat-x;
    }
 nav {
     display: flex;
@@ -60,7 +64,6 @@ nav {
 
 main {
     display:flex;
-    border: 2px solid var(--blue-bell);
     flex: 4; 
     gap: 2px;
 }
@@ -77,18 +80,26 @@ main {
     width:auto;
     height:auto;
     align-self: flex-start;
-    max-height:270px;
+    max-height:320px;
 }
 
 .about-me {
-    padding: 10px;
+    padding: .5em;
     flex: 1;
     min-width:0;
-    border: 2px solid var(--light-blue);
+    border: 40px solid transparent;
+    border-image-source: url("assets/border-bleu.png");
+    border-image-slice: 11%;
+    border-image-repeat: round;
+    border-image-outset:0;
+    background-image: url("assets/bluebg-dots-fade.jpg");
+    background-clip: padding-box;
+    font-weight: bold;
+    color: var(--royal-blue);
 }
 .status {
     border: 2px solid var(--light-blue);
-    flex: 0 0 180px;
+    flex: 0 0 200px;
     padding:10px;
 }
 #statuscafe {
@@ -110,7 +121,13 @@ main {
     display: block;
     height:auto;
     width: 100%;
-    margin:3px;
+    margin-block:10px;
+}
+
+.featuredh2 {
+    margin-left: auto;
+    font-size: 1.5em;
+    margin-bottom: 10px;
 }
 
 .featured {
@@ -120,5 +137,11 @@ main {
 .card {
     margin: 0 auto;
     border: 2px solid red;
-    padding: 10px;
+    padding: 1.5em;
+    max-width: 400px;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
 }
